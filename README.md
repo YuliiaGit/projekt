@@ -1,7 +1,7 @@
 
 # TransactionManager – startovací balíček (Express)
 
-Tento projekt je připraven pro tým, který bude vytvářet jednotlivé cesty (endpointy) pro TransactionManager.
+Tento projekt je připraven pro tým, který bude vytvářet jednotlivé cesty (endpointy) pro TransactionManager.bbb
 
 ## Jak spustit lokálně
 ```bash
